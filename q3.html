@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Where in the world is Rich</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <h1>Where in the world is Rich</h1>
+        <p>Rich was here</p>
+    </main>
+
+    <footer>
+        <p>&copy; Preeti <x-year></x-year></p>
+    </footer>
+
+    <script>
+        class CopyrightYear extends HTMLElement {
+            connectedCallback() {
+                this.innerHTML = new Date().getFullYear();
+            }
+        }
+
+        customElements.define("x-year", CopyrightYear);
+    </script>
+
+</body>
+
+</html>
